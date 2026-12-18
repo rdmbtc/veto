@@ -15,9 +15,11 @@
 .cxx
 local.properties
 *.apk
+!releases/*.apk
 *.aab
 *.keystore
 *.jks
+AI_AGENT_X402_PROMPT.md
 .env
 .env.*
 !.env.example
