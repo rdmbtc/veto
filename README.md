@@ -6,17 +6,29 @@ Give AI coding agents (such as **Codex** or **Claude Code**) a Veto-protected wa
 
 ---
 
-## Download Android App (Release APK)
+## Download Android App
 
-- **Latest Release APK (v1.0, R8-optimized, 4.4 MB):** [Download `veto-release.apk`](https://github.com/rdmbtc/veto/raw/main/releases/veto-release.apk) *(or browse [`releases/veto-release.apk`](releases/veto-release.apk))*
+- **Latest Release (APK):** [GitHub Releases (`v1.0.0`)](https://github.com/rdmbtc/veto/releases/latest)
 - **Requirements:** Android 7.0+ (API 24+), Fingerprint / Face Unlock recommended for live owner approvals.
+
+---
+
+## Built on Arc, Circle & x402
+
+If you are new to this stack, here is how the three core technologies fit together in Veto:
+
+- **Arc ([Arc Testnet](https://explorer.testnet.arc.io), Chain ID `5042002`)** — An EVM-compatible Layer-1 blockchain purpose-built for stablecoin finance and AI-agent commerce, with sub-second finality and **USDC as native gas**. Every guardrail policy, budget cap, and agent payment in Veto settles transparently on Arc Testnet via [`AgentGuard.sol`](web3/contracts/AgentGuard.sol).
+- **Circle ([Circle Wallets / W3S](https://www.circle.com/wallets))** — Provides the custody and signing layer:
+  - **User-Controlled Wallet (Owner MPC):** lives on your phone; you authorize high-value payments, guardrail updates, and unfreezing using **Android BiometricPrompt + Circle Security PIN** without managing raw seed phrases.
+  - **Developer-Controlled Wallets (Agent & Guardian SCA):** smart contract accounts with **Circle Gas Station** support for autonomous AI agent identities and instant 1-swipe emergency `freezeAll()`.
+- **x402 (HTTP 402 Payment Required)** — An open web-native payment protocol for AI agents. When an agent hits a paywalled API (`402 Payment Required`), it requests approval from Veto, waits for your biometric confirmation on mobile, and unlocks the resource with on-chain proof of payment.
 
 ---
 
 ## How It Works
 
 1. **AI Agent requests an x402 paid resource** (weather forecast, financial/market intel, web extraction, compute) using the [`veto-x402`](cli/veto-x402) CLI.
-2. **Guardrails evaluate the payment** against your on-chain policy (`AgentGuard.sol` on Arc Testnet: daily budget, per-transaction cap, domain whitelist, velocity brake, and emergency freeze).
+2. **Guardrails evaluate the payment** against your policy (`AgentGuard.sol` on Arc Testnet: daily budget, per-transaction cap, domain whitelist, velocity brake, and emergency freeze).
 3. **Human-in-the-Loop Biometric Approval:** when approval is required, Veto wakes your phone with a heads-up notification and switches the **Veto Guard** Home Screen Widget to alert mode.
 4. **Approve or Veto in 1 tap:** confirm with **Fingerprint / Face Scan + Circle PIN** to settle USDC on Arc Testnet — or tap **Veto** / slide the **Kill Switch** to block immediately.
 
@@ -43,8 +55,7 @@ Veto/
 │   ├── src/test/            # JVM unit tests (ViewModel, GuardrailEngine, ABI/Keccak-256, live signing)
 │   └── src/androidTest/     # Compose UI, responsive (320dp / 2.0x font), RTL, and Widget layout tests
 ├── cli/veto-x402/           # Node.js CLI & Codex/Claude Code skill for x402 agent payments
-├── web3/                    # Foundry smart contracts (AgentGuard.sol) & Bun/Circle W3S backend
-└── releases/                # Signed Release APK builds for direct Android installation
+└── web3/                    # Foundry smart contracts (AgentGuard.sol) & Bun/Circle W3S backend
 ```
 
 ---

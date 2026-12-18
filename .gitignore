@@ -15,7 +15,6 @@
 .cxx
 local.properties
 *.apk
-!releases/*.apk
 *.aab
 *.keystore
 *.jks
