@@ -1,0 +1,16 @@
+# Add project specific R8 rules here.
+# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+#
+# For more details, see
+#   https://d.android.com/r/tools/r8/keep-rules
+
+# Keep VetoViewModel no-arg constructor for ViewModelProvider reflection under full R8 optimization
+-keepclassmembers class com.example.veto.state.VetoViewModel {
+    public <init>(...);
+}
+
+# Keep @JavascriptInterface bridge methods (VetoCircleBridge in CircleChallengeModal) under full R8 optimization
+-keepattributes RuntimeVisibleAnnotations
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}

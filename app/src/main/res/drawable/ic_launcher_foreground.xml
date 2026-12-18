@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle geometric shield halo inside adaptive safe zone -->
+    <path
+        android:fillColor="#0DFFFFFF"
+        android:pathData="M54,24 L78,33 L78,54 C78,69.5 67.8,80.6 54,85 C40.2,80.6 30,69.5 30,54 L30,33 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#24FFFFFF" />
+    <!-- Crisp porcelain white geometric V left + collinear vertex turn -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M35,39 L52,72 L59.7,59.05"
+        android:strokeWidth="7.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Signature persimmon-orange Veto verification crest (exact collinear continuation) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M59.7,59.05 L74,35"
+        android:strokeWidth="7.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="74"
+                android:endY="35"
+                android:startX="59.7"
+                android:startY="59.05"
+                android:type="linear">
+                <item
+                    android:color="#FD581A"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF7A3D"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Veto</string>
+    <string name="veto_widget_description">Live AI agent balance, Daily Runway, and instant x402 biometric approval alerts.</string>
+    <string name="widget_title_guard">Veto Guard</string>
+    <string name="widget_subtitle_network">Arc Testnet · Live</string>
+    <string name="widget_status_protected">● Protected</string>
+    <string name="widget_alert_eyebrow">BIOMETRIC APPROVAL NEEDED</string>
+    <string name="widget_alert_amount_placeholder">$0.85 USDC</string>
+    <string name="widget_alert_route_placeholder">Codex-x402-Agent → api.perplexity.ai</string>
+    <string name="widget_alert_hint_default">Tap to verify with Fingerprint or Face ID</string>
+    <string name="widget_label_balance">USDC Balance</string>
+    <string name="widget_balance_placeholder">$40.00</string>
+    <string name="widget_agents_placeholder">2 live agents</string>
+    <string name="widget_label_runway">Daily Runway</string>
+    <string name="widget_runway_pct_placeholder" formatted="false">72%</string>
+    <string name="widget_spent_placeholder">$1.42 / $5</string>
+    <string name="widget_footer_armed">x402 Guardrails Armed</string>
+    <string name="widget_action_sync">Sync</string>
+    <string name="widget_action_open">Open</string>
+</resources>

@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.Veto" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/veto_orange</item>
+        <item name="colorPrimaryVariant">@color/veto_ink</item>
+        <item name="colorOnPrimary">@color/veto_white</item>
+        <item name="colorSecondary">@color/veto_ink</item>
+        <item name="colorSecondaryVariant">@color/veto_amber</item>
+        <item name="colorOnSecondary">@color/veto_white</item>
+        <item name="colorAccent">@color/veto_orange</item>
+        <item name="android:colorPrimary">@color/veto_orange</item>
+        <item name="android:colorAccent">@color/veto_orange</item>
+        <item name="android:colorControlActivated">@color/veto_orange</item>
+        <item name="android:colorControlHighlight">@color/veto_orange_soft</item>
+        <item name="android:windowBackground">@color/veto_canvas</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

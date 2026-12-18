@@ -1,0 +1,25 @@
+{
+  "name": "@veto-guard/x402-cli",
+  "version": "1.0.0",
+  "description": "Veto AI Agent x402 CLI for Arc Testnet — human-in-the-loop biometric payment approvals for Codex & Claude Code",
+  "type": "module",
+  "bin": {
+    "veto-x402": "./bin/veto-x402.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/veto-x402.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "veto",
+    "x402",
+    "arc-testnet",
+    "ai-agent",
+    "codex",
+    "claude-code",
+    "usdc"
+  ],
+  "license": "MIT"
+}

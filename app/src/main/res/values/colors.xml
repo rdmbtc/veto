@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="veto_canvas">#FFF1F0ED</color>
+    <color name="veto_orange">#FFFD581A</color>
+    <color name="veto_ink">#FF171719</color>
+    <color name="veto_sage">#FF3E9C5C</color>
+    <color name="veto_amber">#FFC47B2B</color>
+    <color name="veto_orange_soft">#33FD581A</color>
+    <color name="veto_white">#FFFFFFFF</color>
+</resources>
